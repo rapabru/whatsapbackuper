@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Exportar chat</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 250px; }
+    label { display: block; margin-top: 8px; }
+    button { margin-top: 10px; width: 100%; }
+  </style>
+</head>
+<body>
+  <label>Días a exportar:
+    <input type="number" id="days" value="1" min="1" max="30" />
+  </label>
+  <label><input type="checkbox" id="includeMeta" checked /> Incluir remitente y hora</label>
+  <label><input type="checkbox" id="includeImages" /> Incluir imágenes</label>
+  <label>Formato:
+    <select id="format">
+      <option value="clipboard">Portapapeles</option>
+      <option value="txt">TXT</option>
+      <option value="pdf">PDF</option>
+    </select>
+  </label>
+  <button id="export">Exportar</button>
+  <script src="popup.js"></script>
+</body>
+</html>

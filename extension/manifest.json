@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp Chat Exporter",
+  "version": "1.0",
+  "description": "Export WhatsApp Web chat messages from the last N days to clipboard, TXT, or PDF.",
+  "permissions": ["activeTab", "scripting", "downloads", "clipboardWrite"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Chat Exporter"
+  }
+}
